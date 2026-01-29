@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "rootDir": ".",
+    "paths": {
+      "clawdbot/plugin-sdk": ["../../src/plugin-sdk/index.ts"],
+      "moltbot/plugin-sdk": ["../../src/plugin-sdk/index.ts"]
+    }
+  },
+  "include": ["src/**/*", "index.ts"]
+}
